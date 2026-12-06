@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>disable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>EcoFacility</RootNamespace>
+    <AssemblyName>EcoFacility</AssemblyName>
+    <NoWarn>$(NoWarn);WFO1000</NoWarn>
+  </PropertyGroup>
+
+  <!-- Archivos de la versión anterior (noviembre) que quedaron mezclados con la versión actual.
+       Se excluyen de la compilación para evitar clases duplicadas. No se borraron del disco. -->
+  <ItemGroup>
+    <Compile Remove="Contracts\Contratos.cs" />
+    <Compile Remove="Domain\Enumeraciones.cs" />
+    <Compile Remove="Domain\Validacion.cs" />
+    <Compile Remove="Domain\Entidades\**" />
+    <Compile Remove="Domain\Excepciones\Excepciones.cs" />
+    <Compile Remove="Domain\Fabricas\Fabricas.cs" />
+    <Compile Remove="Infrastructure\ExportadorCsv.cs" />
+    <Compile Remove="Infrastructure\SerializadorJson.cs" />
+    <Compile Remove="Infrastructure\SimuladorTiempoReal.cs" />
+    <Compile Remove="Persistence\ContextoDatos.cs" />
+    <Compile Remove="Persistence\RepositorioJson.cs" />
+    <Compile Remove="Presentation\**" />
+    <Compile Remove="Resources\**" />
+    <Compile Remove="Services\**" />
+    <Compile Remove="Tools\Estructuras\GrafoRedElectrica.cs" />
+    <Compile Remove="Tools\Matematicas\CalculoNumerico.cs" />
+  </ItemGroup>
+
+</Project>
